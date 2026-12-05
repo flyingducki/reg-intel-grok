@@ -1,0 +1,54 @@
+Orphan Drug Designation and Expedited Programs for Serious Conditions
+A condensed public-guidance summary, written for demonstration purposes
+
+Note: This is an original, plain-language summary of publicly available FDA guidance on orphan drug designation and expedited development programs. It paraphrases public material, contains no proprietary or company-specific information, and is provided only to demonstrate the analyzer. It is not regulatory advice.
+
+1. Purpose and Scope
+
+This summary describes how sponsors of products intended for rare diseases engage the U.S. Food and Drug Administration (FDA) during development. It covers orphan drug designation under the Orphan Drug Act and four expedited programs: fast track designation, breakthrough therapy designation, accelerated approval, and priority review. It does not address medical devices, veterinary products, or the procedural details of combination products.
+
+2. Orphan Drug Designation
+
+A sponsor must request orphan drug designation before submitting a marketing application for the product. The request should identify the rare disease or condition, describe the drug and the proposed indication, and provide a medically plausible basis for expecting the drug to be effective in that condition.
+
+A drug may qualify for designation if it is intended to treat a condition that affects fewer than 200,000 persons in the United States. A drug may also qualify if it affects more than 200,000 persons and there is no reasonable expectation that the cost of developing and making the drug will be recovered from sales in the United States.
+
+Sponsors should document the prevalence estimate with published sources and should state the basis for the estimate. Where prevalence data are uncertain, the sponsor should explain the assumptions used and provide a sensitivity range. FDA generally responds to a designation request within 90 days of receipt.
+
+A designated product may receive seven years of marketing exclusivity after approval, and the agency may grant the same exclusivity for a clinically superior use of an already approved orphan drug. Sponsors should note that designation does not shorten the review clock and does not guarantee approval.
+
+3. Fast Track Designation
+
+A sponsor seeking fast track designation should submit a request with nonclinical or clinical data demonstrating the product's potential to address an unmet medical need. The agency may grant fast track designation if the product is intended to treat a serious condition and the available data show that it has the potential to address an unmet medical need for that condition.
+
+Sponsors of fast track products may submit portions of a marketing application on a rolling basis, and should request this arrangement in writing. Fast track sponsors are also eligible for more frequent interactions with the review division. The frequency and timing of those interactions are determined case by case.
+
+4. Breakthrough Therapy Designation
+
+Breakthrough therapy designation requires preliminary clinical evidence indicating that the drug may demonstrate substantial improvement over available therapy on a clinically significant endpoint. The evidence should come from a clinical study, and sponsors should describe the endpoint, the comparator, and the magnitude of the observed effect.
+
+Sponsors should discuss the design of the pivotal trial with the agency early in development. The agency may recommend additional endpoints, a different comparator, or a larger safety database, and sponsors should record each recommendation and the corresponding response in the development plan.
+
+5. Accelerated Approval
+
+Under accelerated approval, FDA may rely on a surrogate endpoint or an intermediate clinical endpoint that is reasonably likely to predict clinical benefit. The sponsor must conduct postmarketing confirmatory trials to verify and describe the predicted clinical benefit, and the trials should be underway before approval whenever possible.
+
+If confirmatory trials fail to verify clinical benefit, the agency may withdraw the approval. Sponsors should therefore describe the confirmatory trial design, the planned enrolment, and the expected completion date in the application, and should flag any dependency on a single trial.
+
+6. Priority Review
+
+Priority review sets a goal of six months for review of an application, compared with ten months for standard review. A sponsor should request priority review when the product would provide a significant improvement in the safety or effectiveness of treatment for a serious condition.
+
+A priority review request should be submitted with the marketing application and should summarise the evidence supporting the significant-improvement claim. The agency may deny the request if the evidence does not support the claim, and the sponsor should be prepared to proceed on the standard timetable.
+
+7. Rare Disease Trial Considerations
+
+Enrolment in rare disease trials is often limited, and sponsors should consider adaptive designs, Bayesian methods, extrapolation from adult data, and natural history studies. The agency generally recommends that sponsors discuss novel endpoints and small-sample methods before the pivotal trial begins.
+
+The size of the safety database is not specified in the guidance and is determined case by case. Sponsors should document the safety exposure that would be adequate for the intended duration of treatment and should discuss any planned deviation from the usual exposure with the review division.
+
+8. Interaction with the Agency
+
+Sponsors should request a meeting using the appropriate meeting type and should submit a briefing document that states the purpose of the meeting and the questions to be answered. The briefing document should include a summary of the data, the sponsor's position, and the specific advice requested.
+
+The agency may decline to answer questions that are not supported by data. Sponsors should therefore separate factual questions from policy questions and should state, for each question, what decision would change depending on the answer.
